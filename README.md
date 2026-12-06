@@ -26,6 +26,9 @@
 > [!TIP]
 > In a hurry? `git clone https://github.com/GameDev-Toolkit/global-motorsport-circuits-json.git`, then read any `*.json` file with your language's standard JSON parser. There is **no install, build, or compile step**.
 
+> [!TIP]
+> Want to create or edit circuit layouts instead? Try [Track JSON Builder](https://github.com/GameDev-Toolkit/track-json-builder), a browser-based editor for drawing, spline-editing, and procedurally generating tracks. It can load circuits from this catalog and export compatible JSON layouts; [open the live demo](https://gamedev-toolkit.github.io/track-json-builder/).
+
 ---
 
 ## Table of Contents
